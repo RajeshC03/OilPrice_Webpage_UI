@@ -1,0 +1,212 @@
+*
+{
+    padding:0;
+    margin:0;
+    box-sizing: border-box;
+    font-family: calibri;
+}
+
+.header{
+    /* display: flex; */
+    border:1px solid black;
+    margin-top:2%;
+    width:180px;
+    margin-left:30px;
+
+}
+
+.logo-navlink{
+    /* border:1px solid black; */
+    display: flex;
+    margin:0 auto;
+    width:fit-content;
+}
+
+
+
+.logo{
+    border:1px solid black;
+    width:210px;
+    height:50px;
+    margin-top: 50px;
+    /* margin-left:30px; */
+    background-image: url(oil.png);
+    background-repeat: no-repeat;
+    display: inline-block
+
+}
+
+.nav-link{
+    border: 1px solid black;
+    margin-left: 50px;
+    width:470px;
+    height:50px;
+    margin-top:50px;
+    display:inline-block;
+    font-size: 12px;
+}
+
+.nav-link ul{
+    display:flex;
+    gap:30px;
+    padding-top:17px;
+    /* align-items: center; */
+    justify-content: center;
+}
+
+.nav-link ul li{
+    list-style-type: none;
+    /* display: flex; */
+}
+
+.body{
+    border:1px solid black;
+    justify-content: center;
+    height:480px;
+    width: 100%;
+}
+.img{
+    border:1px solid black;
+    background-image: linear-gradient(to bottom,rgba(0, 0, 0, 0.596),rgba(78, 19, 19, 0.671)),url(https://cdn.pixabay.com/photo/2023/08/16/16/36/oil-8194529_640.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    color:white;
+
+
+}
+
+.body .img{
+    width:990px;
+    height:100%;
+    display: block;
+    margin:0 auto;  
+    justify-content: center;
+
+}
+
+.text{
+    display:block;
+    border:1px solid white;
+    text-align: center;
+    margin-top:70px;
+
+}
+
+.text h1{
+    margin-bottom: 30px;
+}
+
+.text p{
+    /* margin-top:80px; */
+    margin:0 auto;
+    border:1px solid white;
+    text-align: center;
+    width:500px;
+    justify-content: center;
+}
+
+.search-loc{
+    border:1px solid white;
+    display: flex;
+    gap:20px;
+    margin-top:30px;
+    justify-content: center;
+}
+
+
+.body .img .search-box{
+    border: 1px solid white;
+    height:60px;
+    width:100px;
+    display: inline-block;
+
+}
+
+.body .img .location{
+    border: 1px solid white;
+    height:60px;
+    width:100px;
+    display:inline-block;
+}
+
+.body .img .search-btn{
+    border: 1px solid white;
+    height:60px;
+    width:100px;
+    display:inline-block;
+    margin-top:0;
+    /* padding:0 auto; */
+}
+
+
+.body .img .search-loc+p{
+
+    text-align: center;
+    margin-top: 100px;
+}
+
+.footer{
+    display: flex;
+    justify-content: center;
+    gap:7px;
+}
+
+.footer .body-footer1 {
+    border:1px solid black;
+    width:491px;
+    display: inline-block;
+    text-align: center;
+    background-color: grey;
+}
+
+.footer .body-footer2{
+    border:1px solid black;
+    width:491px;
+    display:inline-block;
+    text-align: center;
+    background-color: grey;
+}
+
+.cards{
+    margin-top:90px;
+    margin-bottom: 30px;
+    display: flex;
+    justify-content: center;
+    gap:40px;
+
+}
+
+.cards .card1{
+    border:1px solid black;
+    width:180px;
+    height:170px;
+    font-size: 15px;
+    text-align: center;
+    padding:65px 0;
+    background-color: rgba(128, 128, 128, 0.342);
+}
+
+.cards .card1 h3{
+    font-size: 16px;
+}
+
+.cards .card1 p{
+    font-size: 10px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
